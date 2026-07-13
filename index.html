@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ChainKeeper | Web3 Gaming Memory Coach</title>
+
+    <meta
+      name="description"
+      content="ChainKeeper is an AI companion that remembers your Web3 gaming journey and uses your history to give better recommendations."
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="navbar">
+      <a href="#" class="brand">
+        <div class="logo">CK</div>
+
+        <div>
+          <h1>ChainKeeper</h1>
+          <p>Powered by Walrus Memory</p>
+        </div>
+      </a>
+
+      <div class="network-status">
+        <span class="status-dot"></span>
+        Walrus Mainnet
+      </div>
+    </header>
+
+    <main class="page-container">
+      <section class="hero-section">
+        <div class="hero-copy">
+          <span class="badge">AI memory for Web3 gamers</span>
+
+          <h2>
+            Your gaming journey
+            <span>deserves a memory.</span>
+          </h2>
+
+          <p class="hero-description">
+            ChainKeeper remembers the games you play, the strategies you use,
+            your progress, preferences, and long-term goals. Every conversation
+            starts where your last one ended.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#agent" class="primary-button">Start your journey</a>
+            <a href="#how-it-works" class="secondary-button">
+              See how it works
+            </a>
+          </div>
+
+          <div class="trust-row">
+            <div>
+              <strong>Persistent</strong>
+              <span>Memory across sessions</span>
+            </div>
+
+            <div>
+              <strong>Personal</strong>
+              <span>Advice based on your history</span>
+            </div>
+
+            <div>
+              <strong>Onchain</strong>
+              <span>Powered by Walrus Memory</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="memory-orbit orbit-one"></div>
+          <div class="memory-orbit orbit-two"></div>
+
+          <div class="memory-core">
+            <div class="core-icon">🧠</div>
+            <h3>ChainKeeper Memory</h3>
+            <p>Your gaming history grows with every interaction.</p>
+
+            <div class="memory-tags">
+              <span>Strategy games</span>
+              <span>1 hour daily</span>
+              <span>Sui ecosystem</span>
+              <span>Gaming creator</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section" id="how-it-works">
+        <div class="section-heading">
+          <span class="section-label">How it works</span>
+          <h2>From scattered gaming history to useful memory</h2>
+          <p>
+            ChainKeeper stores only details that can improve future gaming
+            conversations.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-number">01</div>
+            <h3>Share your journey</h3>
+            <p>
+              Tell ChainKeeper about your preferred genres, games, progress,
+              challenges, and gaming goals.
+            </p>
+          </article>
+
+          <article class="feature-card featured-card">
+            <div class="feature-number">02</div>
+            <h3>Store useful memories</h3>
+            <p>
+              Important details are prepared for persistent storage using Walrus
+              Memory instead of being lost after one conversation.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-number">03</div>
+            <h3>Receive better guidance</h3>
+            <p>
+              ChainKeeper recalls relevant history and uses it to provide
+              recommendations that match your actual playstyle.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="agent-section" id="agent">
+        <div class="agent-header">
+          <div>
+            <span class="section-label">Live prototype</span>
+            <h2>Talk to ChainKeeper</h2>
+          </div>
+
+          <div class="agent-status">
+            <span class="status-dot"></span>
+            Agent ready
+          </div>
+        </div>
+
+        <div class="agent-layout">
+          <div class="chat-panel">
+            <div class="chat-topbar">
+              <div class="agent-identity">
+                <div class="agent-avatar">CK</div>
+
+                <div>
+                  <strong>ChainKeeper</strong>
+                  <span>Web3 Gaming Memory Coach</span>
+                </div>
+              </div>
+
+              <button id="clearChatButton" class="clear-button">
+                Clear chat
+              </button>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+              <div class="message assistant-message">
+                <div class="message-avatar">CK</div>
+
+                <div class="message-content">
+                  <p>
+                    Welcome to ChainKeeper. Tell me about the Web3 games you
+                    play, your preferred genres, or the goals you want to
+                    achieve.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <form id="chatForm" class="chat-form">
+              <textarea
+                id="messageInput"
+                placeholder="Example: I prefer strategy games and only play one hour daily."
+                rows="2"
+                required
+              ></textarea>
+
+              <button id="sendButton" type="submit">Send</button>
+            </form>
+          </div>
+
+          <aside class="memory-panel">
+            <div class="memory-panel-header">
+              <div>
+                <span class="section-label">Memory vault</span>
+                <h3>Stored player context</h3>
+              </div>
+
+              <span id="memoryCount" class="memory-count">0 memories</span>
+            </div>
+
+            <div id="memoryList" class="memory-list">
+              <div class="empty-memory">
+                <div class="empty-icon">🗂️</div>
+                <h4>No memories yet</h4>
+                <p>
+                  Useful gaming preferences and milestones will appear here.
+                </p>
+              </div>
+            </div>
+
+            <div class="demo-prompts">
+              <h4>Try these demo messages</h4>
+
+              <button
+                class="prompt-button"
+                data-message="I prefer strategy games and only play one hour daily."
+              >
+                I prefer strategy games.
+              </button>
+
+              <button
+                class="prompt-button"
+                data-message="I started playing EmberQuest and struggle with resource management."
+              >
+                I started playing EmberQuest.
+              </button>
+
+              <button
+                class="prompt-button"
+                data-message="My goal is to become a respected Web3 gaming creator."
+              >
+                My goal is to become a gaming creator.
+              </button>
+
+              <button
+                class="prompt-button"
+                data-message="What kind of Web3 game should I focus on next?"
+              >
+                Recommend my next game.
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>ChainKeeper</strong>
+        <p>
+          Most AI remembers conversations. ChainKeeper remembers your journey.
+        </p>
+      </div>
+
+      <span>Built for the Walrus Memory Prompt Jam</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
